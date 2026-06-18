@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.dashboard-card {
+  width: 90%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-title {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.dashboard-subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* Buttons */
+.insert-btn,
+.read-btn,
+.logout-btn,
+.cancel-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.insert-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.insert-btn:hover {
+  background: #388e3c;
+}
+
+.read-btn {
+  background: #2196f3;
+  color: white;
+}
+
+.read-btn:hover {
+  background: #1976d2;
+}
+
+.logout-btn {
+  background: #f44336;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+}
+
+.cancel-btn {
+  background: #ff9800;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: #f57c00;
+}
+
+/* Form */
+.form-container {
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.form-container button[type="submit"] {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-container button[type="button"] {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Data Cards */
+.data-container {
+  margin-top: 25px;
+}
+
+.data-item {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 5px solid #4caf50;
+}
+
+.data-item p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.data-item strong {
+  color: #ffd54f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .dashboard-title {
+    font-size: 24px;
+  }
+
+  .insert-btn,
+  .read-btn,
+  .logout-btn,
+  .cancel-btn {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

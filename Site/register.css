@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Slider */
+.slider {
+  width: 90%;
+  max-width: 1000px;
+  margin-bottom: 30px;
+}
+
+.slider img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Form Container */
+.container {
+  width: 400px;
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: white;
+}
+
+.container h2 {
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+/* Inputs */
+.container input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.container input:focus {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* Buttons */
+.container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Register Button */
+.container button:first-of-type {
+  background: #4caf50;
+  color: white;
+}
+
+.container button:first-of-type:hover {
+  background: #388e3c;
+  transform: translateY(-2px);
+}
+
+/* Login Button */
+.container button:last-of-type {
+  background: #2196f3;
+  color: white;
+}
+
+.container button:last-of-type:hover {
+  background: #1976d2;
+  transform: translateY(-2px);
+}
+
+/* Error */
+.error {
+  margin-top: 15px;
+  color: #ffb3b3;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .container {
+    width: 95%;
+  }
+
+  .slider {
+    width: 100%;
+  }
+
+  .slider img {
+    height: 220px;
+  }
+}
